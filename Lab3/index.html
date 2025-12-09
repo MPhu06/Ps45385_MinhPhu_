@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap JS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-light bg-light ">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-energy-pilates.png" alt="" style="width: 150px;"/>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Post.html">
+                        <i class="fa-solid fa-list"></i>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list-ul" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m-3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+                        </svg>
+                        Bài viết
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fa-solid fa-film"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-film" viewBox="0 0 16 16">
+  <path d="M0 1a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm4 0v6h8V1zm8 8H4v6h8zM1 1v2h2V1zm2 3H1v2h2zM1 7v2h2V7zm2 3H1v2h2zm-2 3v2h2v-2zM15 1h-2v2h2zm-2 3v2h2V4zm2 3h-2v2h2zm-2 3v2h2v-2zm2 3h-2v2h2z"/>
+</svg> Video</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fa-solid fa-circle-info"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-info-circle-fill" viewBox="0 0 16 16">
+  <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/>
+</svg> Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fa-solid fa-calendar-days"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar3" viewBox="0 0 16 16">
+  <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/>
+  <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+</svg> Sự kiện</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fa-solid fa-user"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-fill" viewBox="0 0 16 16">
+  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg> Tài khoản</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Đăng nhập</a></li>
+                            <li><a class="dropdown-item" href="#">Quên mật khẩu</a></li>
+                            <li><a class="dropdown-item" href="#">Đăng ký thành viên</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav d-flex">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tiếng Việt</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tiếng Anh</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="./images/banner1.jpg" class="d-block w-100" alt="1">
+            </div>
+            <div class="carousel-item">
+            <img src="./images/banner2.jpg" class="d-block w-100" alt="2">
+            </div>
+            <div class="carousel-item">
+            <img src="./images/banner3.jpg" class="d-block w-100" alt="3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Cột trái -->
+            <div class="col-sm-4">
+                <h2 class="text-info mb-3">Về tôi</h2>
+                <div class="card blog bg-light mb-3">
+                    <img src="images/avatar.png" class="card-img-top" alt="..."/>
+                    <div class="card-body">
+                        <h5 class="card-title">Giới thiệu bản thân</h5>
+                        <p class="card-text">TS. Trần Hoàng, Tổ chức Tư vấn sức khỏe quốc tế độc lập<br>
+                            Châm ngôn: Ta không được chọn nơi mình sinh ra, nhưng ta được chọn cách mình sẽ sống
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Cột phải -->
+    <div class="col-sm-8">
+        <h2 class="text-info mb-3">Blog của tôi</h2>
+
+        <div class="row g-3">
+
+            <!-- Card trái -->
+            <div class="col-md-6">
+                <div class="card h-100">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Phương pháp tập Pilates giúp phục hồi chấn thương cột sống
+                            <span class="text-muted"><i class="fa-regular fa-comment"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-fill" viewBox="0 0 16 16">
+    <path d="M2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+    </svg> 16</span>
+                        </h5>
+                        <img src="./images/tap-piltes.jpg" class="card-img-top" alt="...">
+                        <p class="card-text">
+                            Ngoài việc giúp duy trì vóc dáng, cải thiện sự linh hoạt, dẻo dai cho người tập,
+                            Pilates giúp cơ bắp và các khớp mọc dài hơn, kéo giãn hơn...
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card phải -->
+            <div class="col-md-6">
+                <div class="card h-100 p-2">
+                    <ul class="list-unstyled">
+
+                        <li class="d-flex mb-3">
+                            <img src="./images/corevalue.jpg" width="60" class="rounded me-2">
+                            <div>
+                                <p class="mb-1 fw-bold">Biết ơn đời, đời sẽ thương ta</p>
+                                <small class="text-muted"><i class="fa-regular fa-comment"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-fill" viewBox="0 0 16 16">
+    <path d="M2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+    </svg> 30</small>
+                            </div>
+                        </li>
+
+                        <li class="d-flex mb-3">
+                            <img src="./images/orange_300x300.jpg" width="60" class="rounded me-2">
+                            <div>
+                                <p class="mb-1 fw-bold">9 tác dụng tuyệt vời của quả cam</p>
+                                <small class="text-muted"><i class="fa-regular fa-comment"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-fill" viewBox="0 0 16 16">
+    <path d="M2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+    </svg> 28</small>
+                            </div>
+                        </li>
+
+                        <li class="d-flex mb-3">
+                            <img src="./images/sesameoil_300x300.jpg" width="60" class="rounded me-2">
+                            <div>
+                                <p class="mb-1 fw-bold">10 công dụng bất ngờ từ dầu dừa</p>
+                                <small class="text-muted"><i class="fa-regular fa-comment"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-fill" viewBox="0 0 16 16">
+    <path d="M2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+    </svg> 15</small>
+                            </div>
+                        </li>
+
+                        <li class="d-flex">
+                            <img src="./images/spinach_300x300.jpg" width="60" class="rounded me-2">
+                            <div>
+                                <p class="mb-1 fw-bold">Lợi ích khi ăn rau mỗi ngày</p>
+                                <small class="text-muted"><i class="fa-regular fa-comment"></i><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-fill" viewBox="0 0 16 16">
+    <path d="M2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+    </svg> 12</small>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-1">
+            <a href="#" class="btn btn-info text-white px-4">Xem thêm</a>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Cột trái -->
+            <div class="col-sm-4">
+                <!-- Tabs -->
+                <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active text-info fs-4 fw-bold" id="docnhieu-tab" data-bs-toggle="tab" data-bs-target="#docnhieu" type="button" role="tab" aria-controls="docnhieu" aria-selected="true">
+                            Đọc nhiều
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-info fs-4 fw-bold" id="xemnhieu-tab" data-bs-toggle="tab" data-bs-target="#xemnhieu" type="button" role="tab" aria-controls="xemnhieu" aria-selected="false">
+                            Xem nhiều
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="myTabContent">
+                    <!-- Tab 1: Đọc nhiều -->
+                    <div class="tab-pane fade show active" id="docnhieu" role="tabpanel" aria-labelledby="docnhieu-tab">
+                        <ul class="list-unstyled">
+                            <li class="d-flex mb-3">
+                                <img src="./images/corevalue.jpg" width="60" class="rounded me-2">
+                                <div><p class="mb-1 fw-bold">Biết ơn đời, đời sẽ thương ta</p></div>
+                            </li>
+                            <li class="d-flex mb-3">
+                                <img src="./images/sesameoil_300x300.jpg" width="60" class="rounded me-2">
+                                <div><p class="mb-1 fw-bold">10 công dụng bất ngờ từ dầu dừa</p></div>
+                            </li>
+                            <li class="d-flex">
+                                <img src="./images/spinach_300x300.jpg" width="60" class="rounded me-2">
+                                <div><p class="mb-1 fw-bold">Lợi ích khi ăn rau mỗi ngày</p></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tab 2: Xem nhiều -->
+                    <div class="tab-pane fade" id="xemnhieu" role="tabpanel" aria-labelledby="xemnhieu-tab">
+                        <ul class="list-unstyled">
+                            <li class="d-flex mb-1">
+                                <img src="./images/orange_300x300.jpg" width="60" class="rounded me-2">
+                                <div>
+                                    <p class="mb-1 fw-bold">9 tác dụng tuyệt vời của quả cam</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột phải -->
+            <div class="col-sm-8">
+            <h2 class="text-info mb-3 text-center">VIDEO - ĐỪNG BỎ LỠ</h2>
+
+            <div class="row g-3">
+                <!-- Card trái -->
+                <div class="col-md-6">
+                <div class="card h-100 p-2">
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <img src="./images/video1.jpg" width="400" class="rounded mb-2">
+                            <div>
+                            <p class="card-text">
+                                <p class="fw-bold mb-2">Đi xa hơn để trưởng thành hơn</p>
+                                <p class="card-text text-justify">
+                                    Tuổi trẻ chỉ nghĩ đến những chuyến đi, đợi mong một ngày được bay nhảy trên những phương trời mới lạ. 
+                                    Để rồi những cô đơn mề mải, tuổi trẻ ấy muốn một nơi để trở về.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <img src="./images/video3.jpg" width="400" class="rounded mb-2">
+                            <div>
+                            <p class="card-text">
+                                <p class="fw-bold mb-2">Ước gì được trở về tuổi thơ</p>
+                                <p class="card-text text-justify">
+                                    Tuổi trẻ chỉ nghĩ đến những chuyến đi, đợi mong một ngày được bay nhảy trên những phương trời mới lạ. Để rồi những cô đơn mề mải, tuổi trẻ ấy muốn một nơi để trở về.
+
+Ba người thầy vĩ đại
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                </div>
+
+                <!-- Card phải -->
+                <div class="col-md-6">
+                <div class="card h-100 p-2">
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <img src="./images/video2.jpg" width="400" class="rounded mb-2">
+                            <div>
+                            <p class="card-text">
+                                <p class="fw-bold mb-2">Chút tâm tư những ngày cuối năm</p>
+                                <p class="card-text text-justify">
+                                    Guồng quay cuộc sống đâu có vội vàng, đâu có tấp nập đến đâu thì cũng chẳng nằm ngoài quy luật tự nhiên và bất biến xuân, hạ, thu, đông. Và rồi một năm cũ sắp trôi qua.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <img src="./images/video4.jpg" width="400" class="rounded mb-2">
+                            <div>
+                            <p class="card-text">
+                                <p class="fw-bold mb-2">Ba người thầy vĩ đại</p>
+                                <p class="card-text text-justify">
+                                    Ta xem vạn vật là thầy. Tinh thần học hỏi của ta luôn rộng mở hơn tất cả các người. Ta học hỏi từ tất cả mọi vật, từ cành cây ngọn cỏ đến đám mây trên trời kia.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="#" class="btn btn-info text-white px-4">Xem thêm</a>
+            </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-3 mt-5 sticky-bot">
+    <p class="mb-0 small">©Copyright by FPT Polytechnic</p>
+    </footer>
+
+</body>
+</html>

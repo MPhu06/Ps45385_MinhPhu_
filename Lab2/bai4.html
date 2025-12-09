@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
+  <title>Bài 4 </title>
+=======
+  <title>Bài 4 - Modal với Tabs</title>
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+<<<<<<< HEAD
+  <div class="container mt-3 text-center">
+    <h3>Bài tập ứng dụng Modal cho Tài khoản</h3>
+    <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#myModal">
+=======
+  <div class="container mt-3">
+    <h3>Bài tập ứng dụng Modal cho Tài khoản</h3>
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+      Tài khoản
+    </button>
+  </div>
+
+<<<<<<< HEAD
+  <!-- The Modal -->
+  <div class="modal fade" id="myModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h4 class="modal-title">ĐĂNG NHẬP / ĐĂNG KÝ</h4>
+=======
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h4 class="modal-title fw-bold">ĐĂNG NHẬP / ĐĂNG KÝ</h4>
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+<<<<<<< HEAD
+          <!-- Tabs bên trong Modal -->
+          <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" aria-controls="login" aria-selected="true">
+                Đăng Nhập
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button" role="tab" aria-controls="register" aria-selected="false">
+                Đăng Ký Thông Tin
+=======
+          <!-- Tabs -->
+          <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button" role="tab" aria-controls="register" aria-selected="true">
+                Đăng ký
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" aria-controls="login" aria-selected="false">
+                Đăng nhập
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+              </button>
+            </li>
+          </ul>
+
+<<<<<<< HEAD
+          <div class="tab-content" id="myTabContent">
+            <!-- Tab Đăng nhập -->
+            <div class="tab-pane fade show active" id="login" role="tabpanel" aria-labelledby="login-tab">
+              <div class="border border-2 rounded p-4">
+                <form>
+                  <div class="mb-3">
+                    <label for="loginEmail" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="loginEmail" placeholder="name@example.com">
+                  </div>
+                  <div class="mb-3">
+                    <label for="loginPassword" class="form-label">Mật khẩu</label>
+                    <input type="password" class="form-control" id="loginPassword" placeholder="Nhập mật khẩu">
+                  </div>
+                  <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="remember">
+                    <label class="form-check-label" for="remember">Ghi nhớ đăng nhập</label>
+                  </div>
+                  <div class="d-grid">
+                    <button type="submit" class="btn btn-primary fw-bold">Đăng nhập</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Tab Đăng ký -->
+            <div class="tab-pane fade" id="register" role="tabpanel" aria-labelledby="register-tab">
+              <div class="border border-2 rounded p-4">
+                <form>
+                  <div class="mb-3">
+                    <label for="fullname" class="form-label">Họ và tên</label>
+                    <input type="text" class="form-control" id="fullname" placeholder="Nhập họ và tên">
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="name@example.com">
+                  </div>
+                  <div class="mb-3">
+                    <label for="password" class="form-label">Mật khẩu</label>
+                    <input type="password" class="form-control" id="password" placeholder="Nhập mật khẩu">
+                  </div>
+                  <div class="mb-3">
+                    <label for="gender" class="form-label">Giới tính</label>
+                    <select id="gender" class="form-select">
+                      <option selected>Chọn giới tính</option>
+                      <option>Nam</option>
+                      <option>Nữ</option>
+                    </select>
+                  </div>
+                  <div class="mb-3">
+                    <label for="birthday" class="form-label">Ngày sinh</label>
+                    <input type="date" class="form-control" id="birthday">
+                  </div>
+                  <div class="mb-3">
+                    <label for="address" class="form-label">Địa chỉ</label>
+                    <textarea id="address" class="form-control" rows="2" placeholder="Nhập địa chỉ"></textarea>
+                  </div>
+                  <div class="d-grid">
+                    <button type="submit" class="btn btn-success fw-bold">Đăng ký</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+=======
+          <!-- Tab nội dung -->
+          <div class="tab-content">
+            
+            <!-- TAB 1: Đăng ký -->
+            <div class="tab-pane fade show active" id="register" role="tabpanel" aria-labelledby="register-tab">
+              <h5 class="fw-bold text-center mb-3">Form Đăng ký</h5>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">Họ và tên</label>
+                  <input type="text" class="form-control" placeholder="Nhập họ và tên">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" placeholder="Nhập email">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Mật khẩu</label>
+                  <input type="password" class="form-control" placeholder="Nhập mật khẩu">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Giới tính</label>
+                  <select class="form-select">
+                    <option selected>Chọn giới tính</option>
+                    <option>Nam</option>
+                    <option>Nữ</option>
+                  </select>
+                  <div class="mb-3">
+                <label for="gender" class="form-label">tình trạng</label>
+                <select id="gender" class="form-select">
+                  <option selected>Hon nhan </option>
+                  <option>chx kt hon</option>
+                  <option>đã kt hôn </option>
+
+                </select>
+              </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Ngày sinh</label>
+                  <input type="date" class="form-control">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Địa chỉ</label>
+                  <textarea class="form-control" rows="2" placeholder="Nhập địa chỉ"></textarea>
+                </div>
+                <div class="d-grid">
+                  <button type="submit" class="btn btn-success fw-bold">Đăng ký</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- TAB 2: Đăng nhập -->
+            <div class="tab-pane fade" id="login" role="tabpanel" aria-labelledby="login-tab">
+              <h5 class="fw-bold text-center mb-3">Form Đăng nhập</h5>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" placeholder="Nhập email">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Mật khẩu</label>
+                  <input type="password" class="form-control" placeholder="Nhập mật khẩu">
+                </div>
+                <div class="mb-3 form-check">
+                  <input type="checkbox" class="form-check-input" id="remember">
+                  <label for="remember" class="form-check-label">Ghi nhớ đăng nhập</label>
+                </div>a
+                <div class="d-grid">
+                  <button type="submit" class="btn btn-primary fw-bold">Đăng nhập</button>
+                </div>
+              </form>
+            </div>
+
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+        </div>
+<<<<<<< HEAD
+
+=======
+>>>>>>> 88fe7ff (da hoan thanh lab 7 va 8)
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

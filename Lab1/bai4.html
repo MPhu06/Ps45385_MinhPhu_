@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 1 - Energy Pilates</title>
+ <style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #000;
+}
+main {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  gap: 10px;
+}
+section {
+  flex: 1;
+}
+.ve-toi h2 {
+  color: #00a2e8;
+}
+.card {
+  background: #f7f7f7;
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+  box-shadow: 0 0 1px rgba(0,0,0,0.1);
+}
+.avatar {
+  width: 300px;
+  border-radius: 100%;
+  margin-bottom: 2px;
+}
+.chuyenmuc {
+  color: #00a2e8;
+  margin-top: 10px;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.list li {
+  background: #f7f7f7;
+  margin-bottom: 5px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.list li.active {
+  background: #00a2e8;
+  color: white;
+}
+.list li span {
+  background: white;
+  color: #00a2e8;
+  border-radius: 50%;
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.blog h2 {
+  color: #00a2e8;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+.main-post {
+  flex: 2;
+  background: #f7f7f7;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.main-post img {
+  width: 100%;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.side-posts {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.post {
+  background: #f7f7f7;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.post img {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.xem-them {
+  display: block;
+  margin: 20px auto 0;
+  background: #00a2e8;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.xem-them:hover {
+  background: #0086c3;
+}
+
+ </style>
+</head>
+<body>
+  <main>
+    <section class="ve-toi">
+      <h2>Về tôi</h2>
+      <div class="card">
+        <img src="img/avatar.jpg" alt="Avatar" class="avatar">
+        <h3>Giới thiệu bản thân</h3>
+        <p>TS. Trần Hoàng, Tổ chức Tư vấn sức khỏe quốc tế độc lập</p>
+        <p><strong>Châm ngôn:</strong> Ta không được chọn nơi mình sinh ra, nhưng ta được chọn cách mình sẽ sống</p>
+      </div>
+
+      <h3 class="chuyenmuc">Chuyên mục</h3>
+      <ul class="list">
+        <li class="active">Chế độ tập <span>12</span></li>
+        <li>Chế độ dinh dưỡng <span>15</span></li>
+        <li>Cẩm nang cuộc sống <span>99</span></li>
+      </ul>
+    </section>
+
+    <section class="blog">
+      <h2>Blog của tôi</h2>
+      <div class="content">
+        <div class="main-post">
+          <h3>Phương pháp tập Pilates giúp phục hồi chấn thương cột sống <i class="icon">💬16</i></h3>
+          <img src="img/tap-piltes.jpg" alt="Pilates">
+          <p>Ngoài việc giúp duy trì vóc dáng, cải thiện sự linh hoạt, dẻo dai cho người tập, Pilates giúp cơ bắp và các khớp mọc dài hơn, kéo giãn hơn...</p>
+        </div>
+        <div class="side-posts">
+          <div class="post">
+            <img src="img/corevalue.jpg" alt="">
+            <p>Biết ơn đời, đời sẽ thương ta <br><span>💬30</span></p>
+          </div>
+          <div class="post">
+            <img src="img/orange_300x300.jpg" alt="">
+            <p>9 tác dụng tuyệt vời của quả cam <br><span>💬28</span></p>
+          </div>
+          <div class="post">
+            <img src="img/sesameoil_300x300.jpg" alt="">
+            <p>10 công dụng bất ngờ từ dầu dừa <br><span>💬15</span></p>
+          </div>
+          <div class="post">
+            <img src="img/spinach_300x300.jpg" alt="">
+            <p>Lợi ích khi ăn rau mỗi ngày <br><span>💬12</span></p>
+          </div>
+        </div>
+      </div>
+      <button class="xem-them">Xem thêm</button>
+    </section>
+  </main>
+</body>
+</html>
